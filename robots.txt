@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Kada bude poznat domen, ukloni # i upiši ga:
+# Sitemap: https://TVOJ-DOMEN/sitemap.xml

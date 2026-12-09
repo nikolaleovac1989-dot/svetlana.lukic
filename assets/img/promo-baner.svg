@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254">
+<defs><radialGradient id="g" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#f59e0b" stop-opacity=".4"/><stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/></radialGradient></defs>
+<rect width="1254" height="1254" fill="#0b0b0b"/><rect width="1254" height="1254" fill="url(#g)"/>
+<rect x="40" y="40" width="1174" height="1174" fill="none" stroke="#f59e0b" stroke-opacity=".6" stroke-width="3" stroke-dasharray="16 12"/>
+<g text-anchor="middle" font-family="Raleway,Segoe UI,Arial,sans-serif" fill="#fff">
+<text x="627" y="380" font-size="62" letter-spacing="10" fill="#f59e0b">BESPLATAN</text>
+<text x="627" y="590" font-size="230">NLP</text>
+<text x="627" y="700" font-size="74" letter-spacing="6">BASIC TRENING</text>
+<text x="627" y="830" font-size="56" fill="#f59e0b">5 DANA &#183; KREIRAMO NOVU 2027!</text>
+<text x="627" y="1120" font-family="Arial,sans-serif" font-size="34" fill="#b9b2a9">MESTO ZA PROMOTIVNI BANER &#183; 1254 &#215; 1254 px</text>
+</g>
+</svg>
